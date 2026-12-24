@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Notes App
 
 - `api/` - Express REST API (Homework 1)
@@ -30,3 +31,6 @@ Open http://localhost:5173.
 
 Rules: `title` is required; `content` is optional, at most 1000 characters.
 `PUT` accepts either field or both.
+=======
+# Lab05_CSBU103
+>>>>>>> 163dc584630c578bbf2e7da26c067ec0cbce8a0c
